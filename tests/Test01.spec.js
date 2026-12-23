@@ -12,7 +12,7 @@ test('Test01', async ({page}) =>               //Page is a fixture
     await loginPage.Validlogin(username, password);
     */
     await page.goto('https://gmail.com');       //Tab1
-    await expect(page).toHaveTitle(/Gmail/i);
+    await expect(page).toHaveTitle("Gmail");
 
     /*const page2 = await page.context().newPage();       //Tab2
     await page2.goto('https://gmail.com');
@@ -25,5 +25,4 @@ test('Test01', async ({page}) =>               //Page is a fixture
     await googleWindow.waitForLoadState();
     console.log(await googleWindow.url());
     */
-
 });

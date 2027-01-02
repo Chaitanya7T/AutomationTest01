@@ -25,5 +25,5 @@ test('testcase01', async({})=>
     await expect(page).toHaveURL('https://rahulshettyacademy.com/client/#/dashboard/dash');
     await products.first().waitFor();
     console.log(await products.locator('b').allTextContents());
-    await page.pause();
+    //await page.pause();
 })

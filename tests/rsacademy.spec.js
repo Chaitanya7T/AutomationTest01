@@ -57,6 +57,6 @@ test('testcase01', async({page})=>
     }
     const orderIdDetails = await page.locator('.col-text').textContent();
     await expect(orderId.includes(orderIdDetails)).toBe(true);
-    await page.pause();
+    //await page.pause();
 }
 )

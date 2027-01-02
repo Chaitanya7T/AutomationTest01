@@ -10,5 +10,5 @@ custometest('networkintercept', async ({ authentication }) =>
         await route.continue({url: 'https://rahulshettyacademy.com/api/ecom/order/get-orders-for-customer/640f9e7c1d5b0f0015e3a226'});
         await authentication.locator('button: has-text("view")').click();
     });
-    await authentication.pause();
+    //await authentication.pause();
 })

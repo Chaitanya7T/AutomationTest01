@@ -10,6 +10,6 @@ custometest('networkintercept', async ({ authentication }) =>
         await route.fulfill({response, body: JSON.stringify(nullpayload)});
     });
     await authentication.locator('button[routerlink="/dashboard/myorders"]').click();
-    await authentication.pause();
+    //await authentication.pause();
 
 })

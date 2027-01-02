@@ -28,7 +28,7 @@ test ('apitestproduct', async ({page, request}) =>
     await page.locator('button[routerlink="/dashboard/myorders"]').click();
     await page.locator('tr').filter({ hasText: orderid }).getByRole('button', { name: 'View' }).click();
 
-    await page.pause();
+    //await page.pause();
 
     
     
